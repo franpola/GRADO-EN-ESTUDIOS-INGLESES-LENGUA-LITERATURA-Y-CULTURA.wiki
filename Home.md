@@ -1,4 +1,5 @@
-Welcome to the GRADO-EN-ESTUDIOS-INGLESES-LENGUA-LITERATURA-Y-CULTURA wiki!
+Welcome to the GRADO-EN-ESTUDIOS-INGLESES-LENGUA-LITERATURA-Y-CULTURA wiki!  
+[ Guía genérica del grado ](https://github.com/franpola/GRADO-EN-ESTUDIOS-INGLESES-LENGUA-LITERATURA-Y-CULTURA/blob/main/Gu%C3%ADa_de_Titulacion_6402_2026.pdf)
 
 | PRIMER CURSO | ANUALES      | LIBROS | PDF |
 | ------------ | ------------ | ------ | --- |
